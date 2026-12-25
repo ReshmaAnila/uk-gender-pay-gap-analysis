@@ -1,0 +1,30 @@
+// Create each one with Modelling > New measure.
+
+Reports = COUNTROWS ( fact_pay_gap )
+
+Median Gap % = MEDIAN ( fact_pay_gap[diff_median_hourly_percent] )
+
+Median Gap % (Same Employers) =
+CALCULATE ( [Median Gap %], dim_employer[reported_every_year] = TRUE () )
+
+Change Since 2018 (Same Employers) =
+VAR FirstGap = CALCULATE ( [Median Gap % (Same Employers)], dim_year[year] = 2018 )
+RETURN IF ( NOT ISBLANK ( FirstGap ), [Median Gap % (Same Employers)] - FirstGap )
+
+Men Paid More % =
+100 * DIVIDE (
+    CALCULATE ( [Reports], fact_pay_gap[diff_median_hourly_percent] > 0 ),
+    [Reports]
+)
+
+Women in Lowest Quarter % = AVERAGE ( fact_pay_gap[female_lower_quartile] )
+
+Women in Top Quarter % = AVERAGE ( fact_pay_gap[female_top_quartile] )
+
+Late Reports % = 100 * AVERAGE ( fact_pay_gap[late] )
+
+Sector Rank =
+IF (
+    HASONEVALUE ( dim_sector[sector] ),
+    RANKX ( ALLSELECTED ( dim_sector[sector] ), [Median Gap %],, DESC, DENSE )
+)

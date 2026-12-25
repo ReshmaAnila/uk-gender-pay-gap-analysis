@@ -12,4 +12,4 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt pytest
       - run: pytest
-      - run: python src/clean.py && python src/run_queries.py && python src/make_charts.py
+      - run: python src/clean.py && python src/run_queries.py && python src/make_charts.py && python src/export_powerbi.py

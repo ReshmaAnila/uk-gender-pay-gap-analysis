@@ -40,6 +40,10 @@ An analysis of 48,580 pay gap reports that UK employers submitted to the governm
 
 The queries in [`sql/`](sql) use CTEs, self-joins, `CASE`, `HAVING` and window functions (`ROW_NUMBER`, `RANK`, `COUNT` and `SUM OVER`). SQLite has no median function, so I calculated it with `ROW_NUMBER`.
 
+## Power BI model
+
+[`powerbi/`](powerbi) holds a star schema, DAX measures and values to check the report against. The report itself is in progress.
+
 ## Run it yourself
 
 ```bash
@@ -47,6 +51,7 @@ pip install -r requirements.txt
 python src/clean.py        # clean the data and build the database
 python src/run_queries.py  # run the SQL and save the results
 python src/make_charts.py  # draw the charts
+python src/export_powerbi.py  # export the Power BI tables
 ```
 
 To run the tests: `pip install pytest`, then `pytest`.
