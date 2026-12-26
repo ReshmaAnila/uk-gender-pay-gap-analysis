@@ -6,6 +6,14 @@
 
 An analysis of 48,580 pay gap reports that UK employers submitted to the government between 2018 and 2022, using **Python, SQL and matplotlib**.
 
+## The question behind the question
+
+"Is the gap closing?" sounds simple, but the list of employers changes every year. The average can move even if nobody's pay does. The real work was separating a change in pay from a change in who reported.
+
+This is relevant to HR, policy and council teams, and to any business that tracks an average while its customers or staff change underneath it.
+
+**Skills shown:** SQL (CTEs, self-joins, window functions), Python, data cleaning, data modelling and DAX
+
 ## Key findings
 
 1. **Like for like, the gap narrowed from 11.2% to 10.0%.** The figure for all employers rose slightly instead, from 9.4% to 9.7%. The mix of employers changes each year, so the comparison using the same 5,579 employers is more reliable.
