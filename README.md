@@ -27,7 +27,7 @@ An analysis of 48,580 pay gap reports that UK employers submitted to the governm
 
 ## Data cleaning
 
-| Problem | What I did |
+| Problem | Fix |
 |---|---|
 | 125 reports for 2023, before the deadline had passed | Removed, as the year was incomplete |
 | 4 repeat submissions for the same employer and year | Kept the latest |
@@ -38,7 +38,7 @@ An analysis of 48,580 pay gap reports that UK employers submitted to the governm
 
 ## SQL techniques
 
-The queries in [`sql/`](sql) use CTEs, self-joins, `CASE`, `HAVING` and window functions (`ROW_NUMBER`, `RANK`, `COUNT` and `SUM OVER`). SQLite has no median function, so I calculated it with `ROW_NUMBER`.
+The queries in [`sql/`](sql) use CTEs, self-joins, `CASE`, `HAVING` and window functions (`ROW_NUMBER`, `RANK`, `COUNT` and `SUM OVER`). SQLite has no median function, so it is calculated with `ROW_NUMBER`.
 
 ## Power BI model
 
