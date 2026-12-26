@@ -2,24 +2,16 @@
 
 [![Tests](https://github.com/ReshmaAnila/uk-gender-pay-gap-analysis/actions/workflows/tests.yml/badge.svg)](https://github.com/ReshmaAnila/uk-gender-pay-gap-analysis/actions/workflows/tests.yml)
 
-**Is the gender pay gap at UK employers closing, and where is it widest?**
+Large employers in Great Britain, with 250 or more staff, have to publish their gender pay gap. This project looks at 48,580 of those reports from 2018 to 2022 to see whether the gap is closing and where it's widest. It's done in SQL and Python, with a data model ready for Power BI.
 
-An analysis of 48,580 pay gap reports that UK employers submitted to the government between 2018 and 2022, using **Python, SQL and matplotlib**.
+The awkward part is that the list of employers changes every year. The average can move even when nobody's pay has, so the figures are also worked out for just the employers that reported every time.
 
-## The question behind the question
+## Findings
 
-"Is the gap closing?" sounds simple, but the list of employers changes every year. The average can move even if nobody's pay does. The real work was separating a change in pay from a change in who reported.
-
-This is relevant to HR, policy and council teams, and to any business that tracks an average while its customers or staff change underneath it.
-
-**Skills shown:** SQL (CTEs, self-joins, window functions), Python, data cleaning, data modelling and DAX
-
-## Key findings
-
-1. **Like for like, the gap narrowed from 11.2% to 10.0%.** The figure for all employers rose slightly instead, from 9.4% to 9.7%. The mix of employers changes each year, so the comparison using the same 5,579 employers is more reliable.
-2. **Sector matters most.** The typical gap in 2022 was 24.3% in construction and 23.0% in finance, but 0.3% in hospitality.
-3. **Women are under-represented in the best-paid jobs.** On average they hold 54.7% of the lowest paid quarter of jobs and 40.5% of the highest paid quarter.
-4. **Men were paid more at 78% of employers** in 2022. Women were paid more at 13.5%, and 8.5% had no gap.
+1. Like for like, the gap narrowed from 11.2% to 10.0%. The figure for all employers rose slightly instead, from 9.4% to 9.7%. The mix of employers changes each year, so the comparison using the same 5,579 employers is more reliable.
+2. Sector matters most. The typical gap in 2022 was 24.3% in construction and 23.0% in finance, but 0.3% in hospitality.
+3. Women are under-represented in the best-paid jobs. On average they hold 54.7% of the lowest paid quarter of jobs and 40.5% of the highest paid quarter.
+4. Men were paid more at 78% of employers in 2022. Women were paid more at 13.5%, and 8.5% had no gap.
 
 ![Line chart: the median pay gap at employers reporting every year fell from 11.2% in 2018 to 10.0% in 2022, while the figure for all employers rose from 9.4% to 9.7%](charts/trend.png)
 
@@ -27,11 +19,11 @@ This is relevant to HR, policy and council teams, and to any business that track
 
 ![Bar chart: women's share of jobs falls from 54.7% in the lowest paid quarter to 40.5% in the highest](charts/quartiles.png)
 
-## Recommendations
+## What I would take from it
 
-- **Report like-for-like trends** next to the headline figure, which can point the wrong way.
-- **Focus on progression into senior roles**, because women's share falls at each step up the pay range.
-- **Compare employers within their sector**, not with the national figure.
+- Report like-for-like trends next to the headline figure, which can point the wrong way.
+- Focus on progression into senior roles, because women's share falls at each step up the pay range.
+- Compare employers within their sector, not with the national figure.
 
 ## Data cleaning
 
