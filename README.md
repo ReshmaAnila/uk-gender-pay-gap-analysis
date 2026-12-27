@@ -61,7 +61,7 @@ To run the tests: `pip install pytest`, then `pytest`.
 - A pay gap is not the same as unequal pay for the same job. It also reflects which jobs men and women do.
 - Figures are per employer, so a firm of 250 people counts the same as one of 20,000.
 - Reporting was suspended in 2020 because of Covid-19, so fewer employers reported that year.
-- Employers that reported in all five years may differ from those that didn't.
+- The same-employer comparison shows how those 5,579 employers changed. It isn't an estimate for the whole country, because employers that reported every year may differ from those that didn't.
 - An employer with several sector codes is placed in the first one listed.
 - The data ends in June 2022.
 
